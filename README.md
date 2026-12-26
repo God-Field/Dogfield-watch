@@ -1,6 +1,8 @@
 # Dogfield-watch (WatchField)
 
-A native **Wear OS (Kotlin + Jetpack Compose)** **God Field** client crafted for the **Samsung Galaxy Watch 8 Classic** (`438 × 438` circular AMOLED), featuring an authentic God Field–inspired UI, full rotating-bezel navigation, and live **`godfield.net`** support out of the box (plus custom/local **Dogfield** server switching in Settings).
+A native **Wear OS 3.0+ (Kotlin + Jetpack Compose)** **God Field** client designed for round Wear OS smartwatches with rotary input (**rotating bezel or rotating crown**, plus full touch support), featuring an authentic God Field–inspired UI and live **`godfield.net`** support out of the box (plus custom/local **Dogfield** server switching in Settings).
+
+> **Display note:** The circular layout is tuned and screenshot-tested at `438 × 438 px` (`219 dp` round, e.g. Samsung Galaxy Watch 8 Classic) and scales across round Wear OS screens via `dp`. Rotary sensitivity (`Crisp` / `Standard` / `Relaxed`) can be adjusted in Settings to match your watch's bezel or crown.
 
 ---
 
@@ -12,13 +14,13 @@ A native **Wear OS (Kotlin + Jetpack Compose)** **God Field** client crafted for
 
 ---
 
-## Controls (Galaxy Watch 8 Classic)
+## Controls (Rotary + Touch)
 
-- **Rotating Bezel (Ring):**
+- **Rotary Input (Rotating Bezel or Crown):**
   - **Home:** Scrolls smoothly across the 3 game modes (*Royal Duel*, *Hidden Melee*, *Training*).
   - **Training Setup:** Locked directly to adjusting bot count (`1–8 Bots`).
   - **Battle:** Scrolls across playable cards in your hand strip (and *Pray* when holding no weapons).
-  - **Exchange:** Tap **MP** or **`$`** to lock the bezel wheel to scrolling that stat (`±1` against `HP`).
+  - **Exchange:** Tap **MP** or **`$`** to lock rotary scrolling to that stat (`±1` against `HP`).
   - **Target Picker:** Always available at 3 o'clock (`‹ 2/2`, `‹ alive/total`, or `‹ You`) to target **yourself**, an **ally**, or **any enemy** (so HP/MP/curse/guardian cards or weapons can target any living player).
 - **Split-Screen Touch:**
   - **Bottom half:** Selects/deselects the focused card.
@@ -59,7 +61,7 @@ A native **Wear OS (Kotlin + Jetpack Compose)** **God Field** client crafted for
 ./gradlew assembleDebug
 ```
 
-Install onto a Galaxy Watch over Wireless Debugging:
+Install onto a Wear OS watch over Wireless Debugging:
 
 ```sh
 adb pair <WATCH_IP>:<PAIR_PORT>
