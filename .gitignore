@@ -1,0 +1,12 @@
+_ref/
+.gradle/
+.kotlin/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+.DS_Store
+*.log
